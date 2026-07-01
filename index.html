@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>DropCovers | Premium Custom Mobile Back Covers India</title>
+    <meta name="description" content="Elevate your style with premium custom mobile back covers from DropCovers. Military-grade drop protection, stunning designs, and live customizer preview. Fast shipping across India.">
+    <meta name="keywords" content="custom mobile cover, phone covers India, premium phone case, custom iPhone case, OnePlus cover, Samsung back cover, custom printing covers">
+    <meta name="author" content="DropCovers India">
+    <meta property="og:title" content="DropCovers | Premium Custom Mobile Back Covers">
+    <meta property="og:description" content="Design your own custom mobile cover with our live preview tool or choose from our premium artist collections. Drop-proof case design, fast delivery across India.">
+    <meta property="og:image" content="assets/hero_showcase.jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- SVG GRADIENT SPECIFICATIONS (For Icons) -->
+    <svg style="width:0; height:0; position:absolute;" aria-hidden="true">
+        <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8b5cf6" />
+                <stop offset="100%" stop-color="#ec4899" />
+            </linearGradient>
+            <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3b82f6" />
+                <stop offset="100%" stop-color="#8b5cf6" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="header">
+        <div class="container">
+            <a href="#" class="logo" id="logo-link">
+                <!-- Teardrop logo matching user design -->
+                <svg viewBox="0 0 100 100" class="logo-svg" style="width: 28px; height: 28px; display: block;" id="logo-svg">
+                    <path d="M50 5 C 50 5, 88 50, 88 68 A 38 38 0 1 1 12 68 C 12 50, 50 5, 50 5 Z" fill="#1d2088" />
+                    <path d="M50 12 C 50 12, 82 50, 82 68 A 32 32 0 1 1 18 68 C 18 50, 50 12, 50 12 Z" fill="#ffffff" />
+                    <path d="M50 19 C 50 19, 76 48, 76 66 A 26 26 0 0 1 31 71 C 33 63, 37 58, 47 58 C 55 58, 50 35, 50 19 Z" fill="#00aeef" />
+                </svg>
+                <span>DropCovers</span>
+            </a>
+            <nav id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#featured" class="nav-link">Designs</a>
+                <a href="#customizer" class="nav-link">Customizer</a>
+                <a href="#why-us" class="nav-link">Features</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#order" class="nav-link">Order</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-icon-btn" id="cart-toggle" aria-label="Open Shopping Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </button>
+                <div class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero" id="hero">
+        <div class="ambient-glow" style="top:-100px; right:-100px;"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span></span> Custom Mobile Cases India
+                </div>
+                <h1>Protect Your Phone.<br><span>Elevate Your Style.</span></h1>
+                <p>Premium custom mobile back covers featuring gorgeous modern prints, 10ft military-grade shock protection, and scratch-resistant matte coatings. Engineered for the trendsetters.</p>
+                <div class="hero-btns">
+                    <a href="#customizer" class="btn btn-primary">
+                        Design Now
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20h9"></path>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                        </svg>
+                    </a>
+                    <a href="#featured" class="btn btn-secondary">Explore Designs</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-visual-bg"></div>
+                <div class="hero-floating-case" id="hero-interactive-case">
+                    <!-- Standard image rendering with CSS fallback -->
+                    <img src="assets/hero_showcase.jpg" alt="AntiGravity Premium Phone Case Showcase" onerror="this.style.display='none'; document.getElementById('hero-case-fallback').style.display='block';">
+                    <div class="phone-case-fallback" id="hero-case-fallback" style="display:none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: FEATURED COVERS -->
+    <section class="featured" id="featured">
+        <div class="ambient-glow" style="bottom:-200px; left:-200px;"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Artist Series</span>
+                <h2>Featured Collections</h2>
+                <p>Explore our hot-selling premium back cover designs curated by leading digital artists.</p>
+            </div>
+            
+            <div class="featured-grid">
+                <!-- Product Card 1 -->
+                <div class="glass-card product-card reveal">
+                    <div class="product-img-wrapper">
+                        <span class="product-badge">Best Seller</span>
+                        <div class="product-camera-bump"></div>
+                        <img src="assets/astral_void.jpg" alt="Astral Void Mobile Cover" class="product-img" onerror="this.src='https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=400&q=80';">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Astral Void</h3>
+                        <div class="product-price-row">
+                            <div>
+                                <span class="product-price">₹999</span>
+                                <span class="product-mrp">₹1,499</span>
+                            </div>
+                            <span class="product-discount">33% OFF</span>
+                        </div>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="featured-1" data-name="Astral Void Cover" data-price="999" data-img="assets/astral_void.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="glass-card product-card reveal">
+                    <div class="product-img-wrapper">
+                        <div class="product-camera-bump"></div>
+                        <img src="assets/marble_aurora.jpg" alt="Marble Aurora Mobile Cover" class="product-img" onerror="this.src='https://images.unsplash.com/photo-1533038590840-1cde6b668a91?w=400&q=80';">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Marble Aurora</h3>
+                        <div class="product-price-row">
+                            <div>
+                                <span class="product-price">₹999</span>
+                                <span class="product-mrp">₹1,499</span>
+                            </div>
+                            <span class="product-discount">33% OFF</span>
+                        </div>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="featured-2" data-name="Marble Aurora Cover" data-price="999" data-img="assets/marble_aurora.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="glass-card product-card reveal">
+                    <div class="product-img-wrapper">
+                        <div class="product-camera-bump"></div>
+                        <img src="assets/neon_cyber.jpg" alt="Neon Cyber Mobile Cover" class="product-img" onerror="this.src='https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=80';">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Neon Cyber</h3>
+                        <div class="product-price-row">
+                            <div>
+                                <span class="product-price">₹999</span>
+                                <span class="product-mrp">₹1,499</span>
+                            </div>
+                            <span class="product-discount">33% OFF</span>
+                        </div>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="featured-3" data-name="Neon Cyber Cover" data-price="999" data-img="assets/neon_cyber.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="glass-card product-card reveal">
+                    <div class="product-img-wrapper">
+                        <span class="product-badge">New</span>
+                        <div class="product-camera-bump"></div>
+                        <img src="assets/carbon_stealth.jpg" alt="Carbon Stealth Mobile Cover" class="product-img" onerror="this.src='https://images.unsplash.com/photo-1504051771394-dd2e66b2e08f?w=400&q=80';">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Carbon Stealth</h3>
+                        <div class="product-price-row">
+                            <div>
+                                <span class="product-price">₹999</span>
+                                <span class="product-mrp">₹1,499</span>
+                            </div>
+                            <span class="product-discount">33% OFF</span>
+                        </div>
+                    </div>
+                    <button class="product-btn add-to-cart-btn" data-id="featured-4" data-name="Carbon Stealth Cover" data-price="999" data-img="assets/carbon_stealth.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: CUSTOM DESIGN CUSTOMIZER -->
+    <section class="customizer" id="customizer">
+        <div class="ambient-glow" style="top:200px; right:-100px;"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Studio Customizer</span>
+                <h2>Create Your Own</h2>
+                <p>Upload your own high-resolution image and customize a truly unique phone case in real-time.</p>
+            </div>
+
+            <div class="glass-card customizer-grid reveal">
+                <!-- Mockup Preview Column -->
+                <div class="mockup-container">
+                    <div class="phone-mockup iphone-15" id="live-phone-mockup">
+                        <div class="camera-bump">
+                            <div class="lens"></div>
+                            <div class="lens"></div>
+                            <div class="lens"></div>
+                            <div class="lens-flash"></div>
+                        </div>
+                        <div class="mockup-design-area" id="mockup-bg"></div>
+                        <div class="logo-watermark">DropCovers</div>
+                    </div>
+                </div>
+
+                <!-- Controls Column -->
+                <div class="customizer-controls">
+                    <!-- Step 1: Model Selection -->
+                    <div class="control-group">
+                        <label for="device-model">1. Select Your Device</label>
+                        <select id="device-model" class="customizer-select">
+                            <option value="iphone-15" data-name="iPhone 15 Pro">iPhone 15 Pro</option>
+                            <option value="samsung-s24" data-name="Samsung S24 Ultra">Samsung S24 Ultra</option>
+                            <option value="oneplus-12" data-name="OnePlus 12">OnePlus 12</option>
+                        </select>
+                    </div>
+
+                    <!-- Step 2: Upload Cover Design -->
+                    <div class="control-group">
+                        <label>2. Upload Your Image/Artwork</label>
+                        <div class="upload-box" id="drop-zone">
+                            <input type="file" id="image-upload" accept="image/*" style="display:none;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>Click or Drag & Drop Image Here</span>
+                            <small>Supports PNG, JPG, JPEG (Min. 1000px resolution recommended)</small>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Align and Fit Image -->
+                    <div class="control-group" id="alignment-controls" style="opacity: 0.5; pointer-events: none;">
+                        <label>3. Adjust Image Position</label>
+                        <div class="slider-adjustments">
+                            <div class="slider-row">
+                                <span>Zoom</span>
+                                <input type="range" id="zoom-slider" min="100" max="300" value="100">
+                            </div>
+                            <div class="slider-row">
+                                <span>Shift X</span>
+                                <input type="range" id="shift-x-slider" min="-100" max="100" value="0">
+                            </div>
+                            <div class="slider-row">
+                                <span>Shift Y</span>
+                                <input type="range" id="shift-y-slider" min="-100" max="100" value="0">
+                            </div>
+                            <div class="slider-row">
+                                <span>Rotate</span>
+                                <input type="range" id="rotate-slider" min="-180" max="180" value="0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add customized design to Cart -->
+                    <button class="btn btn-primary" id="add-custom-cart-btn" style="width: 100%; margin-top: 10px;">
+                        Add Custom Design to Cart
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: WHY CHOOSE ANTIGRAVITY -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Why DropCovers</span>
+                <h2>Gravity-Defying Standards</h2>
+                <p>We blend high-end artistic design with durable armor protection for your device.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="glass-card feature-card reveal">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                            <line x1="12" y1="22" x2="12" y2="15.5"></line>
+                            <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
+                            <polyline points="2 15.5 12 8.5 22 15.5"></polyline>
+                            <line x1="12" y1="2" x2="12" y2="8.5"></line>
+                        </svg>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>Sleek, scratch-resistant polycarbonate cases print layouts with ultra-vivid embedded inks that never fade.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-card feature-card reveal">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <h3>Express Delivery</h3>
+                    <p>Fast dispatch and trackable express shipping across 19,000+ pin codes in India. Delivered in 3-5 days.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-card feature-card reveal">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Shock Protection</h3>
+                    <p>Features drop-cushioning TPU bumpers, raised camera rims, and shock absorption to survive a 10ft drop.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="glass-card feature-card reveal">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+                        </svg>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>Not satisfied with your fits? Enjoy a hassle-free, no-questions-asked replacement within 7 days of delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: ORDER PROCESS -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Simple Steps</span>
+                <h2>The Ordering Process</h2>
+                <p>See how your custom cover progresses from a design mockup to your hands.</p>
+            </div>
+
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-card reveal">
+                    <div class="process-num">1</div>
+                    <h3>Choose Design</h3>
+                    <p>Select from our gorgeous art catalog or upload your custom photo/pattern.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-card reveal">
+                    <div class="process-num">2</div>
+                    <h3>Customize</h3>
+                    <p>Select your exact phone model, adjust alignment, and preview layout.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-card reveal">
+                    <div class="process-num">3</div>
+                    <h3>Checkout</h3>
+                    <p>Confirm the shopping cart, complete shipping details, and pay securely.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-card reveal">
+                    <div class="process-num">4</div>
+                    <h3>Delivery</h3>
+                    <p>We precision print, quality audit, package premium, and ship right to you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: CUSTOMER REVIEWS -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Wall of Love</span>
+                <h2>What Backers Say</h2>
+                <p>Join thousands of phone enthusiasts in India who trust DropCovers Cases.</p>
+            </div>
+
+            <div class="reviews-slider-container reveal">
+                <div class="glass-card slider-wrapper">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide active" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&h=100&fit=crop&q=80" alt="Aarav M." class="testimonial-avatar">
+                        <div class="rating-stars">
+                            <!-- 5 Stars SVGs -->
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <p class="testimonial-text">"The custom image customizer is extremely easy to use. I uploaded an abstract digital art piece, and the resulting case is perfect! The print is deep matte and the bumper is very solid."</p>
+                        <div class="testimonial-author">Aarav Malhotra</div>
+                        <div class="testimonial-location">Bangalore, Karnataka</div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&q=80" alt="Rhea S." class="testimonial-avatar">
+                        <div class="rating-stars">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <p class="testimonial-text">"I ordered the Marble Aurora cover for my Samsung S24. The look is so premium. People literally ask me where I got it. The drop defense is legit too; already dropped it twice with zero scratches."</p>
+                        <div class="testimonial-author">Rhea Sen</div>
+                        <div class="testimonial-location">Mumbai, Maharashtra</div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&q=80" alt="Kabir D." class="testimonial-avatar">
+                        <div class="rating-stars">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <p class="testimonial-text">"Extremely satisfied! Fast shipping to Delhi in just 3 days. The Carbon Stealth design has this lovely textured feel, and the orange stripe makes it look so futuristic."</p>
+                        <div class="testimonial-author">Kabir Dua</div>
+                        <div class="testimonial-location">New Delhi, Delhi</div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-arrow" id="prev-review" aria-label="Previous Review">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots" id="slider-dots-container">
+                        <span class="slider-dot active" data-index="0"></span>
+                        <span class="slider-dot" data-index="1"></span>
+                        <span class="slider-dot" data-index="2"></span>
+                    </div>
+                    <button class="slider-arrow" id="next-review" aria-label="Next Review">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: ORDER SECTION / CHECKOUT -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">Secure Checkout</span>
+                <h2>Finalize Your Order</h2>
+                <p>Complete your delivery address and contact details to proceed with order fulfillment.</p>
+            </div>
+
+            <div class="order-grid reveal">
+                <!-- Shipping & Details Form -->
+                <form class="glass-card checkout-form-container" id="checkout-form">
+                    <h3>Billing & Delivery Address</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="shipping-name">Full Name *</label>
+                            <input type="text" id="shipping-name" class="form-input" placeholder="e.g. Aarav Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="shipping-phone">Phone Number (For Delivery updates) *</label>
+                            <input type="tel" id="shipping-phone" class="form-input" placeholder="e.g. +91 98765 43210" pattern="[0-9]{10}" title="Ten digit mobile number" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="shipping-email">Email Address *</label>
+                        <input type="email" id="shipping-email" class="form-input" placeholder="e.g. aarav@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="shipping-address">Delivery Address *</label>
+                        <textarea id="shipping-address" class="form-input" placeholder="House/Flat No., Building Name, Street Address" required></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="shipping-city">City *</label>
+                            <input type="text" id="shipping-city" class="form-input" placeholder="e.g. Bangalore" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="shipping-pincode">Pincode *</label>
+                            <input type="text" id="shipping-pincode" class="form-input" placeholder="e.g. 560001" pattern="[0-9]{6}" title="6-digit Indian PIN Code" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Direct design file upload overlay if not using customizer -->
+                    <div class="form-group" style="margin-top: 10px;">
+                        <label>Or, Upload Design Image Directly here (Optional)</label>
+                        <input type="file" id="direct-upload-input" accept="image/*" class="form-input" style="padding: 8px;">
+                    </div>
+                </form>
+
+                <!-- Cart Summary & Placement -->
+                <div class="glass-card cart-summary-panel">
+                    <h3>Order Summary</h3>
+                    
+                    <div class="cart-items-list" id="cart-summary-items">
+                        <!-- Dynamic items list -->
+                        <div class="cart-empty-message">Your shopping cart is empty. Choose a featured design or use the Customizer to start.</div>
+                    </div>
+
+                    <div class="price-breakdown">
+                        <div class="price-row">
+                            <span>Subtotal</span>
+                            <span id="summary-subtotal">₹0</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Shipping</span>
+                            <span class="free-tag">FREE</span>
+                        </div>
+                        <div class="price-row total">
+                            <span>Total (INR)</span>
+                            <span id="summary-total">₹0</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" form="checkout-form" class="btn btn-primary" id="place-order-btn" style="width:100%;" disabled>
+                        Place Order (Cash on Delivery)
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </button>
+                    <p style="text-align:center; font-size:0.75rem; color:var(--color-text-gray); margin-top:12px;">🔒 Payments secured with end-to-end encryption. COD available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo" style="margin-bottom:16px;">
+                    <svg viewBox="0 0 100 100" class="logo-svg" style="width: 28px; height: 28px; display: block;">
+                        <path d="M50 5 C 50 5, 88 50, 88 68 A 38 38 0 1 1 12 68 C 12 50, 50 5, 50 5 Z" fill="#1d2088" />
+                        <path d="M50 12 C 50 12, 82 50, 82 68 A 32 32 0 1 1 18 68 C 18 50, 50 12, 50 12 Z" fill="#ffffff" />
+                        <path d="M50 19 C 50 19, 76 48, 76 66 A 26 26 0 0 1 31 71 C 33 63, 37 58, 47 58 C 55 58, 50 35, 50 19 Z" fill="#00aeef" />
+                    </svg>
+                    <span>DropCovers</span>
+                </a>
+                <p>Designing modern, drop-proof, gravity-defying mobile back covers for flagship devices in India. Express yourself without compromise.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/dropcovers.in" target="_blank" class="social-btn" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/919876543210" target="_blank" class="social-btn" aria-label="WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#featured">Featured Covers</a></li>
+                    <li><a href="#customizer">Custom Design Studio</a></li>
+                    <li><a href="#why-us">Shock Protection</a></li>
+                    <li><a href="#process">How it Works</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="mailto:support@dropcovers.in">support@dropcovers.in</a></li>
+                    <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                    <li><a href="#order">Fulfillment Policy</a></li>
+                    <li><a href="#privacy">Terms & Privacy</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DropCovers India. All rights reserved.</p>
+            <p>Designed with ❤️ for premium mobile customizers.</p>
+        </div>
+    </footer>
+
+    <!-- SUCCESS OVERLAY MODAL -->
+    <div class="success-modal" id="order-success-modal">
+        <div class="glass-card modal-content">
+            <div class="success-checkmark">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h3>Order Placed Successfully!</h3>
+            <p>Thank you for shopping with DropCovers. Your premium cover design has been submitted. Our team is handcrafting your case right now.</p>
+            <div class="order-id-badge" id="success-order-id">AG-8291-7649</div>
+            <p style="font-size:0.85rem; color:var(--color-text-gray);">A confirmation SMS & email has been sent. Expected delivery: 3-5 business days.</p>
+            <button class="btn btn-primary" id="modal-close-btn" style="width: 100%; margin-top: 20px;">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- JS Logic File -->
+    <script src="app.js"></script>
+</body>
+</html>
